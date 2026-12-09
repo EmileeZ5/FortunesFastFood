@@ -1,19 +1,10 @@
-javac Upgrades.java
-javac TicketMenu.java
-javac StationMenu.java
-javac Player.java
-javac OrderStation.java
-javac Order.java
-javac Minigame.java
-javac GamePanel.java
-javac GameFrame.java
-javac FortuneFastFood.java
-javac Food.java
-javac DrinkStation.java
-javac Drink.java
-javac CookStation.java
-javac Burger.java
-javac AssemblyStation.java
-pause
-java FortuneFastFood
+@echo off
+rem Compile and run Fortune's Fast Food (run from this folder)
+javac -d bin src\*.java
+if errorlevel 1 (
+    echo Compile failed. Make sure Java ^(JDK 8 or newer^) is installed.
+    pause
+    exit /b 1
+)
+java -cp bin FortuneFastFood
 pause
