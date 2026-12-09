@@ -1,5 +1,9 @@
 # Fortune's Fast Food 🍔
 
+[![CI](https://github.com/EmileeZ5/FortunesFastFood/actions/workflows/ci.yml/badge.svg)](https://github.com/EmileeZ5/FortunesFastFood/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Java 8+](https://img.shields.io/badge/Java-8%2B-orange.svg)
+
 A burger-shop management game written in **Java** (Swing). You work the counter, taking and fulfilling orders as quickly and accurately as you can, earn tips, and buy upgrades to get promoted.
 
 Built by **Emilee Zhang** and **Nevetha Arullinkam** (May to June 2025).
@@ -52,7 +56,18 @@ About 3,000 lines of Java across 18 classes, with the game loop on its own threa
 
 All hand-drawn art lives in `assets/images/`, sounds in `assets/sounds/`.
 
-Scoring is calculated in `Order.java`: topping placement and count, how well the meat is cooked, whether the drink is right, and the time taken.
+### How scoring works
+Scoring lives in `Order.java`, as small methods that each return a 0 to 100 score:
+
+| Method | What it rewards |
+|---|---|
+| `calculateCookScore` | Pulling the patty off at the ideal moment. Scores fall off linearly on either side, and a burnt or missing patty scores 0 (and earns no tip). |
+| `calculateAccuracyScore` | Toppings in the order the ticket asks for: full credit for the right topping in the right spot, a little for a right topping in the wrong spot, and a penalty for toppings that aren't on the ticket or a wrong total count. |
+| `calculatePlacementScore` | How centred each topping was in the stacking minigame (shown on the results screen). |
+| `calculateDrinkScore` | The right drink, or 0 for the wrong one. |
+| `calculateTimeBonus` | Speed, but it's only added when the rest of the score is already good, so rushing a bad burger doesn't pay. |
+
+`calculateTips` combines the topping accuracy, cook and drink scores into a tip, and adds the time bonus only for orders that already scored well. Because these methods don't touch the screen, they're covered by unit tests (see below).
 
 ## Run it
 Requires Java (JDK 8 or newer) and a screen at least **1440 × 900** pixels, since the game window has a fixed size and can't be resized. On a smaller screen, parts of the game will be cut off.
@@ -65,6 +80,20 @@ java -cp bin FortuneFastFood
 ```
 
 The game loads its art and sounds from `assets/` by relative path, so run these from the project's top-level folder. On Windows you can also double-click `runMe.bat`, which runs the same two commands.
+
+## Tests
+The scoring logic has a small suite of unit tests (`test/OrderTest.java`). It has no dependencies, just the JDK. From the project's top-level folder:
+
+```bash
+javac -d bin src/*.java
+javac -cp bin -d bin test/*.java
+java -Djava.awt.headless=true -cp bin OrderTest
+```
+
+It runs automatically on every push and pull request through GitHub Actions (`.github/workflows/ci.yml`).
+
+## License
+Code is released under the [MIT License](LICENSE). The two audio files in `assets/sounds/` are third-party and are not covered by it (see Credits).
 
 ## Credits
 Made by Emilee Zhang and Nevetha Arullinkam. We wrote the game ourselves and drew all the artwork by hand. The only outside help in the code is the looping-music logic in `Sound.java`, adapted from a YouTube tutorial, and a number-formatting tip from StackOverflow in `Order.java`. Inspired by *Papa's Pizzeria*.
