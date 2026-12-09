@@ -14,7 +14,6 @@ public class Upgrades extends Rectangle {
 	public Color lightGreen;
 	public double upgradesMultiplier;
 	public static Image scooterImage;
-	public static Image promotion;
 	public boolean gotPromoted;
 	public static Image endOfGame;
 	public static Image arrow;
@@ -23,7 +22,6 @@ public class Upgrades extends Rectangle {
 	public Upgrades() {
 		super(1440, 900);
 		scooterImage = new ImageIcon("assets/images/scooter.png").getImage();
-		promotion = new ImageIcon("assets/images/promotion.png").getImage();
 		endOfGame = new ImageIcon("assets/images/congratulations.png").getImage();
 		arrow = new ImageIcon("assets/images/arrow.png").getImage();
 		gotPromoted = false;
