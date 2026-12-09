@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Compile the game
+        run: |
+          mkdir -p bin
+          javac -d bin src/*.java
+
+      - name: Compile the tests
+        run: javac -cp bin -d bin test/*.java
+
+      - name: Run the tests
+        run: java -Djava.awt.headless=true -cp bin OrderTest
