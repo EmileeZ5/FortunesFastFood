@@ -21,9 +21,9 @@ public class OrderStation {
     // Constructor for orderstation, reads list of customer names
     public OrderStation() {
         ordersInLine = new Order[10];
-        customerNames = readListFromFile("customerNames.txt");
+        customerNames = readListFromFile("assets/customerNames.txt");
         numOrdersInLine = 0;
-        backgroundImage = new ImageIcon("orderstation.png").getImage();
+        backgroundImage = new ImageIcon("assets/images/orderstation.png").getImage();
         dayEnded = false;
 
         generateStartingCustomers(true);
@@ -33,10 +33,10 @@ public class OrderStation {
     static {
         customerImages = new Image[58];
         for (int i = 0; i < 46; i++) {
-            customerImages[i] = new ImageIcon("girl" + (i + 1) + ".png").getImage();
+            customerImages[i] = new ImageIcon("assets/images/girl" + (i + 1) + ".png").getImage();
         }
         for (int i = 46; i < 57; i++) {
-            customerImages[i] = new ImageIcon("boy" + (i - 45) + ".png").getImage();
+            customerImages[i] = new ImageIcon("assets/images/boy" + (i - 45) + ".png").getImage();
 
         }
     }
@@ -94,7 +94,7 @@ public class OrderStation {
         Order newOrder;
         int time = 27;
         
-        customerNames = readListFromFile("customerNames.txt");
+        customerNames = readListFromFile("assets/customerNames.txt");
         name = customerNames[(int) (Math.random() * 50)];
 
         // Decides on number of burgers and number of drinks

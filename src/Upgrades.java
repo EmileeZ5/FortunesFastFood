@@ -22,10 +22,10 @@ public class Upgrades extends Rectangle {
 // Constructor for ticket menu with empty order list
 	public Upgrades() {
 		super(1440, 900);
-		scooterImage = new ImageIcon("scooter.png").getImage();
-		promotion = new ImageIcon("promotion.png").getImage();
-		endOfGame = new ImageIcon("congratulations.png").getImage();
-		arrow = new ImageIcon("arrow.png").getImage();
+		scooterImage = new ImageIcon("assets/images/scooter.png").getImage();
+		promotion = new ImageIcon("assets/images/promotion.png").getImage();
+		endOfGame = new ImageIcon("assets/images/congratulations.png").getImage();
+		arrow = new ImageIcon("assets/images/arrow.png").getImage();
 		gotPromoted = false;
 		options = new boolean[2][3];
 		upgradesActivated = new boolean[2][3];

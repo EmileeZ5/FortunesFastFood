@@ -20,9 +20,9 @@ public class Drink extends Food {
 
 	static {
 		// Getting drink-related images
-		cupAndCap = new ImageIcon("cupandcap.png").getImage();
-		cupAndCapAndStraw = new ImageIcon("cupandcapandstraw.png").getImage();
-		cup = new ImageIcon("cup.png").getImage();
+		cupAndCap = new ImageIcon("assets/images/cupandcap.png").getImage();
+		cupAndCapAndStraw = new ImageIcon("assets/images/cupandcapandstraw.png").getImage();
+		cup = new ImageIcon("assets/images/cup.png").getImage();
 
 	}
 

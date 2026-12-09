@@ -23,7 +23,7 @@ public class Sound {
         // Allows for the program to have music looping continuously
         public static void playMusic() {
                 try {
-                        File file = new File("background.wav");
+                        File file = new File("assets/sounds/background.wav");
 
                         if (file.exists()) {
                                 AudioInputStream audioInput = AudioSystem.getAudioInputStream(file);

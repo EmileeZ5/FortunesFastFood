@@ -61,7 +61,7 @@ public class Burger extends Food {
         cookStages = new Image[8];
         // creating images for burger
         for (int i = 0; i < 8; i++) {
-            cookStages[i] = new ImageIcon("cook" + (i + 1) + ".png").getImage();
+            cookStages[i] = new ImageIcon("assets/images/cook" + (i + 1) + ".png").getImage();
         }
         // creating colours for burger
         transparentColor = new Color(200, 200, 200, 100);

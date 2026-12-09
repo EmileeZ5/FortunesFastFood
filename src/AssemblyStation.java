@@ -31,11 +31,11 @@ public class AssemblyStation extends Rectangle {
 	static {
 		toppingImages = new Image[7];
 		for (int i = 2; i < 7; i++) {
-			toppingImages[i - 2] = new ImageIcon("toppings" + i + ".png").getImage();
+			toppingImages[i - 2] = new ImageIcon("assets/images/toppings" + i + ".png").getImage();
 		}
-		topBun = new ImageIcon("top_bun.png").getImage();
-		bottomBun = new ImageIcon("bottom_bun.png").getImage();
-		backgroundImage = new ImageIcon("assemblystation.png").getImage();
+		topBun = new ImageIcon("assets/images/top_bun.png").getImage();
+		bottomBun = new ImageIcon("assets/images/bottom_bun.png").getImage();
+		backgroundImage = new ImageIcon("assets/images/assemblystation.png").getImage();
 	}
 
 	// method recording the x and y coordinate of a mouse click

@@ -30,7 +30,7 @@ public class CookStation extends Rectangle {
 		burgerSelected = false;
 		numberOnStove = 0;
 		removeSelected = false;
-		backgroundImage = new ImageIcon("cookstation.png").getImage();
+		backgroundImage = new ImageIcon("assets/images/cookstation.png").getImage();
 	}
 
 	static {

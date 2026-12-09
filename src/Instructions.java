@@ -16,7 +16,7 @@ public class Instructions extends Rectangle {
 	public Instructions() {
 		stepsCompleted = new boolean[20];
 		instructionsWanted = true;
-		arrow = new ImageIcon("arrow.png").getImage();
+		arrow = new ImageIcon("assets/images/arrow.png").getImage();
 
 	}
 

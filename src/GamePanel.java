@@ -48,7 +48,7 @@ public class GamePanel extends JPanel implements Runnable {
         endOfDay = false;
         viewInstructions = true;
         this.setFocusable(true);
-        trash = new ImageIcon("trash.png").getImage();
+        trash = new ImageIcon("assets/images/trash.png").getImage();
         addMouseListener(new MouseAdapter() {
             public void mousePressed(MouseEvent e) {
                 station.mousePressed(e);
@@ -137,7 +137,7 @@ public class GamePanel extends JPanel implements Runnable {
         if (orderStation.dayEnded == false) {
             station.switchStation();
             if (station.switchedStation == true) {
-                sounds.playSoundEffect("bounce.wav");
+                sounds.playSoundEffect("assets/sounds/bounce.wav");
             }
             updateButton();
             if (station.activeStation == 2) {

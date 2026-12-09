@@ -33,10 +33,10 @@ public class TicketMenu extends Rectangle {
 		currentOrders = new Order[10];
 		trashSelected = false;
 		activeStationNumber = 1;
-		orderIcon = new ImageIcon("ordersicon.png").getImage();
-		drinkIcon = new ImageIcon("drinksicon.png").getImage();
-		assemblyIcon = new ImageIcon("burgersicon.png").getImage();
-		cookIcon = new ImageIcon("fireicon.png").getImage();
+		orderIcon = new ImageIcon("assets/images/ordersicon.png").getImage();
+		drinkIcon = new ImageIcon("assets/images/drinksicon.png").getImage();
+		assemblyIcon = new ImageIcon("assets/images/burgersicon.png").getImage();
+		cookIcon = new ImageIcon("assets/images/fireicon.png").getImage();
 	}
 
 	public void setStation(int stationNumber) {

@@ -24,15 +24,15 @@ public class DrinkStation extends Rectangle {
 	// Constructor for drinkstation
 	public DrinkStation() {
 		drinkActive = null;
-		backgroundImage = new ImageIcon("drinkstation.png").getImage();
-		holder = new ImageIcon("holder.png").getImage();
+		backgroundImage = new ImageIcon("assets/images/drinkstation.png").getImage();
+		holder = new ImageIcon("assets/images/holder.png").getImage();
 		drinkPoured = false;
 		cupSelected = false;
 		strawAdded = false;
 		flavour = null;
-		cupStack = new ImageIcon("cupStack.png").getImage();
-		pouringLiquid = new ImageIcon("pouringLiquid.png").getImage();
-		pouringCoke = new ImageIcon("pouringCoke.png").getImage();
+		cupStack = new ImageIcon("assets/images/cupStack.png").getImage();
+		pouringLiquid = new ImageIcon("assets/images/pouringLiquid.png").getImage();
+		pouringCoke = new ImageIcon("assets/images/pouringCoke.png").getImage();
 		pouringState = false;
 
 	}

@@ -32,7 +32,7 @@ public class Player {
         x = 0;
         y = 0;
         error = "";
-		endOfDay = new ImageIcon("blackboard.png").getImage();
+		endOfDay = new ImageIcon("assets/images/blackboard.png").getImage();
 
     }
 
